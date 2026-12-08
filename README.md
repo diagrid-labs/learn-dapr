@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> To learn Dapr, see the [Dapr docs](https://docs.dapr.io/getting-started/) and [Dapr University](https://www.diagrid.io/dapr-university).
+
 # Learn Dapr 🎩
 
 [![Check Links](https://github.com/diagrid-labs/learn-dapr/actions/workflows/links.yml/badge.svg)](https://github.com/diagrid-labs/learn-dapr/actions/workflows/links.yml)
